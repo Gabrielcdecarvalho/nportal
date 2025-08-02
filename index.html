@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal do Educador - Relatórios Pedagógicos</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/docx/7.1.0/docx.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/FileSaver.js/2.0.5/FileSaver.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+<body>
+    <!-- Tela de Login -->
+    <section id="login" class="section active">
+        <div class="login-container">
+            <div class="login-header">
+                <h1><i class="fas fa-graduation-cap"></i> Portal do Educador</h1>
+                <p>Relatórios Pedagógicos Automatizados</p>
+            </div>
+            
+            <div class="login-card">
+                <div class="login-icon">
+                    <i class="fas fa-lock"></i>
+                </div>
+                <h2>Acesso Restrito</h2>
+                <p class="login-description">Para profissionais da educação</p>
+                
+                <form id="login-form">
+                    <div class="form-group">
+                        <label for="password">Senha de Acesso</label>
+                        <input type="password" id="password" placeholder="Digite a senha" required>
+                    </div>
+                    
+                    <div id="login-error" class="error-message"></div>
+                    
+                    <button type="submit" class="btn-login">
+                        <i class="fas fa-sign-in-alt"></i> Acessar Portal
+                    </button>
+                </form>
+                
+                <div class="login-footer">
+                    <p>Para obter acesso, entre em contato com a administração</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Conteúdo Principal (aparece após login) -->
+    <section id="main-content" class="section">
+        <!-- Todo o conteúdo será carregado aqui via JavaScript -->
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
